@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Allan Andy Craig Exploration & Drilling – Borehole Drilling Zimbabwe</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{
+  --navy:#0d1b4b;
+  --navy2:#0a1535;
+  --teal:#0b2535;
+  --green:#00cc00;
+  --white:#fff;
+  --light:#f7f7f7;
+  --gray:#5a5a6e;
+  --border:#e5e5e5;
+}
+html{scroll-behavior:smooth;}
+body{font-family:'Nunito Sans',sans-serif;color:#222;overflow-x:hidden;}
+
+/* ─── TOPBAR ─── */
+.topbar{background:#fff;border-bottom:1px solid var(--border);padding:7px 48px;display:flex;align-items:center;justify-content:space-between;font-size:.84rem;}
+.tb-left{display:flex;align-items:center;gap:8px;color:var(--navy);font-weight:700;}
+.tb-left svg{width:17px;height:17px;color:var(--green);}
+.tb-right{display:flex;gap:28px;}
+.tb-right a{color:var(--navy);text-decoration:none;font-weight:700;font-size:.83rem;transition:color .2s;}
+.tb-right a:hover{color:var(--green);}
+
+/* ─── NAV ─── */
+nav{position:sticky;top:0;z-index:900;background:#fff;border-bottom:1px solid var(--border);height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;box-shadow:0 2px 16px rgba(0,0,0,.07);}
+.logo{display:flex;align-items:center;gap:0;}
+.logo-pill{background:var(--navy);border:3px solid var(--green);border-radius:60px;padding:9px 20px;display:flex;align-items:center;gap:10px;}
+.logo-pill svg{width:26px;height:26px;color:var(--green);}
+.logo-name{line-height:1.15;}
+.logo-name strong{display:block;color:#fff;font-size:.92rem;font-weight:900;text-transform:uppercase;letter-spacing:.4px;}
+.logo-name span{display:block;color:var(--green);font-size:.58rem;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;}
+.nav-links{display:flex;align-items:center;gap:4px;list-style:none;}
+.nav-links a{color:var(--navy);text-decoration:none;font-weight:700;font-size:.88rem;padding:8px 13px;border-radius:4px;transition:color .2s;display:flex;align-items:center;gap:3px;}
+.nav-links a:hover{color:var(--green);}
+.nav-links a svg{width:11px;height:11px;}
+.nav-r{display:flex;align-items:center;gap:10px;}
+.btn-quote{background:var(--navy);color:#fff;padding:11px 22px;border-radius:4px;text-decoration:none;font-weight:800;font-size:.86rem;border:none;cursor:pointer;transition:background .2s;}
+.btn-quote:hover{background:var(--green);color:var(--navy);}
+.ham{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px;}
+.ham span{display:block;width:25px;height:2px;background:var(--navy);border-radius:2px;transition:all .3s;}
+.ham.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.ham.open span:nth-child(2){opacity:0;}
+.ham.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* ─── SLIDE PANEL ─── */
+.panel{position:fixed;top:0;right:-110%;width:380px;max-width:100%;height:100vh;background:#fff;z-index:9999;padding:36px 32px 36px;overflow-y:auto;transition:right .4s cubic-bezier(.4,0,.2,1);box-shadow:-6px 0 40px rgba(0,0,0,.18);}
+.panel.open{right:0;}
+.panel-x{position:absolute;top:18px;right:18px;background:none;border:none;font-size:1.5rem;cursor:pointer;color:var(--navy);font-weight:300;}
+.panel-title{font-size:1.25rem;font-weight:900;color:var(--navy);margin-bottom:24px;}
+.panel-nav{list-style:none;border-top:1px solid var(--border);}
+.panel-nav li a{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--border);color:var(--navy);text-decoration:none;font-weight:700;font-size:.97rem;transition:color .2s;}
+.panel-nav li a:hover{color:var(--green);}
+.panel-nav li a svg{width:14px;height:14px;}
+.panel-promo-title{font-size:1rem;font-weight:900;color:var(--navy);margin:28px 0 12px;}
+.panel-img{width:100%;border-radius:6px;object-fit:cover;height:160px;}
+.panel-promo-text{font-size:.84rem;color:var(--gray);line-height:1.65;margin:10px 0 14px;}
+.panel-promo-btn{display:inline-block;background:var(--navy);color:#fff;padding:10px 22px;border-radius:4px;text-decoration:none;font-weight:800;font-size:.84rem;transition:background .2s;}
+.panel-promo-btn:hover{background:var(--green);color:var(--navy);}
+.panel-socials{display:flex;gap:8px;margin-top:20px;}
+.panel-socials a{width:36px;height:36px;border:1px solid var(--border);border-radius:4px;display:flex;align-items:center;justify-content:center;color:var(--navy);font-size:.7rem;font-weight:700;text-decoration:none;transition:all .2s;}
+.panel-socials a:hover{background:var(--navy);color:#fff;border-color:var(--navy);}
+.overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:9998;}
+.overlay.on{display:block;}
+
+/* ─── HERO ─── */
+.hero{background:#fff;padding:70px 48px 0;text-align:center;}
+.hero-eyebrow{font-size:.82rem;color:var(--gray);margin-bottom:14px;font-weight:600;}
+.hero h1{font-size:clamp(2.4rem,5.5vw,4.2rem);font-weight:900;color:var(--navy);line-height:1.03;margin-bottom:8px;}
+.hero-cursor{display:inline-block;width:3px;height:.9em;background:var(--navy);margin-left:3px;vertical-align:middle;animation:blink .7s infinite;}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:0;}}
+.hero-sub{font-size:clamp(.9rem,1.8vw,1.07rem);color:var(--gray);margin:16px auto 48px;max-width:560px;line-height:1.7;font-weight:600;}
+.hero-img-wrap{position:relative;max-width:1100px;margin:0 auto;border-radius:16px 16px 0 0;overflow:hidden;height:500px;}
+.hero-img-wrap img{width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block;}
+
+/* ─── STATS ─── */
+.stats{background:#fff;padding:48px 48px;display:flex;justify-content:flex-end;gap:70px;flex-wrap:wrap;max-width:1100px;margin:0 auto;}
+.stat-n{font-size:3.8rem;font-weight:900;color:var(--navy);line-height:1;}
+.stat-l{font-size:.82rem;color:var(--gray);font-weight:700;margin-top:4px;text-align:center;}
+
+/* ─── SECTION COMMONS ─── */
+.w{max-width:1200px;margin:0 auto;}
+.sec{padding:80px 48px;}
+.sec-sm{padding:60px 48px;}
+
+/* ─── ALT WATER SYSTEMS ─── */
+.aws-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-bottom:24px;border-bottom:1px solid var(--border);}
+.aws-head h2{font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:900;color:var(--navy);}
+.aws-cards{display:grid;grid-template-columns:repeat(3,1fr);margin-top:36px;gap:0;}
+.aws-card{padding:28px 30px;border-left:3px solid var(--border);}
+.aws-card:first-child{border-left:3px solid var(--green);}
+.aws-icon svg{width:60px;height:60px;color:var(--green);margin-bottom:18px;}
+.aws-card h3{font-size:1.05rem;font-weight:900;color:var(--navy);margin-bottom:10px;}
+.aws-card p{font-size:.88rem;color:var(--gray);line-height:1.7;}
+
+/* ─── DARK SECTION (SDG) ─── */
+.dark{background:var(--navy);position:relative;overflow:hidden;}
+.dark-tri{position:absolute;pointer-events:none;}
+.dark-tri.tr1{right:-50px;bottom:-50px;width:0;height:0;border-left:220px solid transparent;border-bottom:220px solid var(--teal);opacity:.55;}
+.dark-tri.tr2{right:80px;bottom:60px;width:0;height:0;border-left:120px solid transparent;border-bottom:120px solid var(--navy2);opacity:.7;}
+.sdg-inner{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;position:relative;z-index:1;}
+.sdg-left h2{font-size:clamp(1.6rem,3vw,2.5rem);font-weight:900;color:#fff;line-height:1.12;margin-bottom:20px;}
+.sdg-left hr{border:none;border-top:1px solid rgba(255,255,255,.15);margin:20px 0;}
+.sdg-left>p{color:rgba(255,255,255,.7);font-size:.9rem;line-height:1.82;margin-bottom:24px;}
+.sdg-feats{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid rgba(255,255,255,.1);}
+.sdg-feat{padding:18px 18px 18px 0;border-bottom:1px solid rgba(255,255,255,.08);}
+.sdg-feat:nth-child(even){padding-left:18px;border-left:1px solid rgba(255,255,255,.08);}
+.sdg-feat svg{width:34px;height:34px;color:var(--green);margin-bottom:10px;}
+.sdg-feat h4{font-size:.9rem;font-weight:900;color:#fff;margin-bottom:5px;}
+.sdg-feat p{font-size:.8rem;color:rgba(255,255,255,.55);line-height:1.6;}
+.sdg-btn{display:inline-block;background:var(--green);color:var(--navy);padding:13px 26px;border-radius:4px;text-decoration:none;font-weight:900;font-size:.88rem;margin-top:22px;transition:background .2s;}
+.sdg-btn:hover{background:#00ee00;}
+.sdg-right{display:flex;flex-direction:column;gap:18px;}
+.sdg-photo{border-radius:8px;overflow:hidden;height:280px;}
+.sdg-photo img{width:100%;height:100%;object-fit:cover;object-position:top;}
+.sdg-why{background:rgba(255,255,255,.05);border-radius:6px;padding:22px 24px;}
+.sdg-why h3{font-size:.98rem;font-weight:900;color:#fff;margin-bottom:14px;}
+.sdg-why ul{list-style:none;display:flex;flex-direction:column;gap:9px;}
+.sdg-why li{display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.78);font-size:.88rem;}
+.sdg-why li svg{width:15px;height:15px;color:var(--green);flex-shrink:0;}
+.sdg-call{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.04);border-radius:6px;padding:16px 20px;}
+.call-icon{width:48px;height:48px;background:var(--green);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.call-icon svg{width:22px;height:22px;color:var(--navy);}
+.call-label{font-size:.74rem;color:rgba(255,255,255,.45);font-weight:600;}
+.call-num{font-size:1.25rem;font-weight:900;color:#fff;}
+
+/* ─── WHAT WE OFFER ─── */
+.offer-top{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-bottom:36px;}
+.offer-top h2{font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:900;color:var(--navy);}
+.offer-top .lead{font-size:.98rem;font-weight:700;color:var(--navy);line-height:1.6;margin-bottom:8px;}
+.offer-top .body{font-size:.88rem;color:var(--gray);line-height:1.8;}
+.offer-hr{border:none;border-top:1px solid var(--border);margin-bottom:36px;}
+.offer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.o-card{background:#fff;border-radius:4px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.07);cursor:pointer;transition:transform .25s,box-shadow .25s;}
+.o-card:hover{transform:translateY(-5px);box-shadow:0 10px 28px rgba(0,0,0,.13);}
+.o-img{aspect-ratio:4/3;overflow:hidden;}
+.o-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s;display:block;}
+.o-card:hover .o-img img{transform:scale(1.06);}
+.o-body{padding:18px 20px;}
+.o-cat{font-size:.72rem;font-weight:700;color:var(--gray);text-transform:uppercase;letter-spacing:.4px;border-bottom:2px solid var(--green);padding-bottom:7px;margin-bottom:9px;display:inline-block;}
+.o-card h3{font-size:1.08rem;font-weight:900;color:var(--navy);line-height:1.25;}
+
+/* ─── MARQUEE ─── */
+.mq{overflow:hidden;padding:20px 0;background:#fff;border-top:1px solid var(--border);}
+.mq-track{display:flex;width:max-content;animation:mq 28s linear infinite;}
+.mq-item{font-size:clamp(2rem,5vw,3.8rem);font-weight:900;color:var(--navy);padding:0 36px;white-space:nowrap;}
+@keyframes mq{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+/* ─── INVEST DARK ─── */
+.inv-inner{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;position:relative;z-index:1;}
+.inv-eyebrow{font-size:.78rem;font-weight:700;color:var(--green);letter-spacing:.5px;margin-bottom:10px;}
+.inv-h2{font-size:clamp(1.5rem,2.8vw,2.2rem);font-weight:900;color:#fff;line-height:1.18;margin-bottom:16px;}
+.inv-p{color:rgba(255,255,255,.68);font-size:.9rem;line-height:1.82;margin-bottom:20px;}
+.inv-link{color:var(--green);text-decoration:none;font-weight:700;font-size:.88rem;display:inline-flex;align-items:center;gap:5px;}
+.inv-link:hover{color:#00ee00;}
+.inv-h3{font-size:1.1rem;font-weight:900;color:#fff;line-height:1.3;margin-bottom:16px;}
+.inv-list{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:22px;}
+.inv-list li{display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.78);font-size:.88rem;}
+.inv-list li svg{width:15px;height:15px;color:var(--green);flex-shrink:0;}
+.inv-hr{border:none;border-top:1px solid rgba(255,255,255,.12);margin:18px 0;}
+
+/* ─── ADVISOR / SPLIT SECTIONS ─── */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
+.split-photo{border-radius:8px;overflow:hidden;}
+.split-photo img{width:100%;display:block;object-fit:cover;}
+.eyebrow-bar{display:flex;align-items:flex-start;gap:12px;margin-bottom:14px;}
+.eyebrow-bar .bar{width:4px;min-height:38px;background:var(--navy);border-radius:2px;flex-shrink:0;}
+.eyebrow-bar p{font-size:.83rem;color:var(--gray);line-height:1.6;font-weight:600;}
+.split-hr{border:none;border-top:1px solid var(--border);margin:18px 0;}
+.split-h2{font-size:clamp(1.4rem,2.5vw,1.9rem);font-weight:900;color:var(--navy);line-height:1.2;margin-bottom:13px;}
+.split-p{font-size:.88rem;color:var(--gray);line-height:1.82;margin-bottom:22px;}
+.outline-btn{display:inline-block;border:2px solid var(--navy);color:var(--navy);padding:11px 26px;border-radius:4px;text-decoration:none;font-weight:800;font-size:.86rem;transition:all .2s;}
+.outline-btn:hover{background:var(--navy);color:#fff;}
+
+/* dark split */
+.dark-split .split-h2{color:#fff;}
+.dark-split .split-p{color:rgba(255,255,255,.68);}
+.dark-split .eyebrow-bar .bar{background:rgba(255,255,255,.3);}
+.dark-split .eyebrow-bar p{color:rgba(255,255,255,.45);}
+.dark-split .split-hr{border-color:rgba(255,255,255,.12);}
+
+/* ─── VALUES (dark) ─── */
+.vals-inner{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;position:relative;z-index:1;}
+.vals-left h2{font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:900;color:#fff;margin-bottom:10px;}
+.vals-left .sub{color:rgba(255,255,255,.45);font-size:.84rem;font-weight:600;margin-bottom:16px;}
+.vals-left ul{list-style:none;display:flex;flex-direction:column;gap:14px;}
+.vals-left ul li{display:flex;align-items:flex-start;gap:12px;color:rgba(255,255,255,.78);font-size:.9rem;line-height:1.6;}
+.vals-left ul li svg{width:16px;height:16px;color:var(--green);margin-top:3px;flex-shrink:0;}
+.vals-left ul li strong{color:#fff;}
+.vals-right{position:relative;display:flex;align-items:center;justify-content:center;height:340px;}
+.vals-circle{width:220px;height:220px;border-radius:50%;border:2px solid rgba(255,255,255,.25);background:rgba(255,255,255,.04);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;z-index:2;position:relative;}
+.vals-circle-title{font-size:1rem;font-weight:900;color:#fff;margin-bottom:8px;}
+.vals-circle-text{font-size:.76rem;color:rgba(255,255,255,.55);line-height:1.5;}
+.orb{position:absolute;width:52px;height:52px;background:var(--green);border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:default;transition:background .2s;}
+.orb:hover{background:#00ee00;}
+.orb svg{width:24px;height:24px;color:var(--navy);}
+.orb1{top:0;left:50%;transform:translateX(-50%);}
+.orb2{top:50%;right:0;transform:translateY(-50%);}
+.orb3{bottom:0;left:50%;transform:translateX(-50%);}
+.orb4{top:50%;left:0;transform:translateY(-50%);}
+.orb-ring{position:absolute;inset:0;margin:auto;width:280px;height:280px;border-radius:50%;border:1.5px dashed rgba(0,204,0,.35);}
+
+/* ─── VISION MISSION CULTURE (dark) ─── */
+.vmc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative;z-index:1;}
+.vmc-card{padding:32px 28px;border-right:1px solid rgba(255,255,255,.08);}
+.vmc-card:last-child{border-right:none;}
+.vmc-card h3{font-size:1rem;font-weight:900;color:#fff;margin-bottom:18px;}
+.vmc-img{width:100%;aspect-ratio:4/3;border-radius:6px;overflow:hidden;margin-bottom:16px;}
+.vmc-img img{width:100%;height:100%;object-fit:cover;display:block;}
+.vmc-card p{font-size:.86rem;color:rgba(255,255,255,.65);line-height:1.72;}
+
+/* ─── HISTORY TIMELINE ─── */
+.hist-top{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-bottom:36px;align-items:end;padding-bottom:24px;border-bottom:1px solid var(--border);}
+.hist-top h2{font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:900;color:var(--navy);}
+.hist-top p{font-size:.9rem;color:var(--gray);line-height:1.7;}
+.timeline{display:flex;flex-direction:column;gap:0;}
+.tl-item{display:grid;grid-template-columns:200px 1fr;gap:32px;padding:32px 0;border-bottom:1px solid var(--border);}
+.tl-item:last-child{border-bottom:none;}
+.tl-left{border-left:3px solid var(--border);padding-left:18px;}
+.tl-year{font-size:1.4rem;font-weight:900;color:var(--navy);}
+.tl-label{font-size:.8rem;color:var(--gray);font-weight:600;margin-top:3px;}
+.tl-right{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+.tl-photo{border-radius:6px;overflow:hidden;aspect-ratio:4/3;}
+.tl-photo img{width:100%;height:100%;object-fit:cover;}
+.tl-text{font-size:.88rem;color:var(--gray);line-height:1.82;}
+
+/* ─── FAQ ─── */
+.faq-top{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-bottom:40px;}
+.faq-top h2{font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:900;color:var(--navy);}
+.faq-top .faq-sub{font-size:.9rem;color:var(--gray);line-height:1.7;}
+.faq-top .faq-sub a{color:var(--green);font-weight:700;text-decoration:underline;}
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.faq-item{background:var(--light);border-radius:4px;padding:16px 18px;display:flex;align-items:center;gap:12px;cursor:pointer;transition:background .2s;}
+.faq-item:hover{background:#ececec;}
+.faq-arrow{width:28px;height:28px;border:2px solid var(--green);border-radius:4px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.faq-arrow svg{width:13px;height:13px;color:var(--green);}
+.faq-item p{font-size:.88rem;font-weight:700;color:var(--navy);text-decoration:underline;line-height:1.4;}
+.faq-answer{display:none;grid-column:1/-1;background:#fff;border:1px solid var(--border);border-radius:4px;padding:18px 20px;font-size:.88rem;color:var(--gray);line-height:1.75;margin-top:-2px;}
+.faq-answer.show{display:block;}
+
+/* ─── REVIEWS ─── */
+.reviews-inner{display:grid;grid-template-columns:340px 1fr;gap:0;}
+.rev-left{padding-right:48px;border-right:1px solid var(--border);}
+.rev-left h2{font-size:clamp(1.6rem,3vw,2.3rem);font-weight:900;color:var(--navy);line-height:1.2;margin-bottom:10px;}
+.rev-left .sub{font-weight:700;color:var(--navy);font-size:.9rem;margin-bottom:20px;}
+.stars-big{color:#f5a623;font-size:1.4rem;letter-spacing:3px;}
+.rating-text{font-size:.8rem;color:var(--gray);margin-top:4px;}
+.rev-right{padding-left:48px;}
+.rev-slides{position:relative;overflow:hidden;}
+.rev-track{display:flex;transition:transform .5s ease;}
+.rev-slide{min-width:100%;}
+.rev-quote{font-size:.97rem;color:var(--navy);line-height:1.78;margin-bottom:22px;font-weight:400;}
+.reviewer{display:flex;align-items:center;gap:13px;}
+.rev-av{width:50px;height:50px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1rem;flex-shrink:0;}
+.rev-name{font-weight:800;color:var(--navy);font-size:.92rem;}
+.rev-loc{font-size:.78rem;color:var(--gray);}
+.rev-rating{color:#f5a623;font-size:.82rem;margin-top:2px;}
+.rev-dots{display:flex;gap:7px;margin-top:20px;}
+.dot{width:9px;height:9px;border-radius:50%;background:#ccc;cursor:pointer;transition:background .2s;}
+.dot.on{background:var(--navy);}
+
+/* ─── NEWS ─── */
+.news-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-bottom:36px;}
+.news-head h2{font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:900;color:var(--navy);}
+.news-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;}
+.news-item{display:flex;flex-direction:column;gap:6px;}
+.news-meta{display:flex;align-items:center;gap:8px;font-size:.76rem;color:var(--gray);border-left:3px solid var(--navy);padding-left:10px;}
+.news-item img{width:100%;border-radius:6px;aspect-ratio:16/9;object-fit:cover;}
+.news-item h3{font-size:1.07rem;font-weight:900;color:var(--navy);line-height:1.3;margin-top:4px;}
+.read-more{color:var(--navy);font-size:.84rem;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:4px;margin-top:4px;transition:color .2s;}
+.read-more:hover{color:var(--green);}
+.read-more svg{width:12px;height:12px;}
+
+/* ─── PROJECTS ─── */
+.proj-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;}
+.proj-card{border-radius:4px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.07);cursor:pointer;transition:transform .25s,box-shadow .25s;}
+.proj-card:hover{transform:translateY(-4px);box-shadow:0 10px 28px rgba(0,0,0,.13);}
+.proj-img{aspect-ratio:16/9;overflow:hidden;}
+.proj-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s;display:block;}
+.proj-card:hover .proj-img img{transform:scale(1.05);}
+.proj-body{padding:16px 18px 20px;border-left:3px solid var(--green);}
+.proj-cat{font-size:.72rem;font-weight:700;color:var(--gray);text-decoration:underline;margin-bottom:6px;}
+.proj-card h3{font-size:1.05rem;font-weight:900;color:var(--navy);line-height:1.25;}
+
+/* ─── CTA BAND ─── */
+.cta-band{background:var(--green);display:grid;grid-template-columns:1fr auto;align-items:center;gap:32px;padding:32px 60px;}
+.cta-band h3{font-size:clamp(1.1rem,2.5vw,1.6rem);font-weight:900;color:var(--navy);line-height:1.25;}
+.cta-band-btn{background:var(--navy);color:#fff;padding:14px 28px;border-radius:4px;text-decoration:none;font-weight:800;font-size:.9rem;white-space:nowrap;transition:background .2s;}
+.cta-band-btn:hover{background:#0a1535;}
+
+/* ─── CONTACT ─── */
+.contact-map{width:100%;height:340px;background:#ddd;position:relative;overflow:hidden;}
+.contact-map iframe{width:100%;height:100%;border:none;display:block;}
+.contact-inner{display:grid;grid-template-columns:1fr 1.4fr;gap:60px;}
+.contact-info h2{font-size:clamp(1.4rem,2.5vw,1.9rem);font-weight:900;color:var(--navy);margin-bottom:28px;}
+.contact-block{margin-bottom:22px;}
+.contact-block-title{font-size:.78rem;font-weight:900;text-transform:uppercase;letter-spacing:1px;color:var(--navy);border-left:3px solid var(--green);padding-left:10px;margin-bottom:8px;}
+.contact-block p,.contact-block a{font-size:.9rem;color:var(--gray);line-height:1.7;text-decoration:none;display:block;}
+.contact-block a:hover{color:var(--green);}
+.contact-socials{display:flex;gap:8px;margin-top:8px;}
+.contact-socials a{width:36px;height:36px;background:var(--navy);color:#fff;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:.7rem;font-weight:700;text-decoration:none;transition:background .2s;}
+.contact-socials a:hover{background:var(--green);color:var(--navy);}
+.contact-form-title{font-size:1.4rem;font-weight:900;color:var(--navy);margin-bottom:24px;}
+.cf{display:flex;flex-direction:column;gap:14px;}
+.cf input,.cf select,.cf textarea{width:100%;border:none;border-bottom:1px solid #ccc;padding:12px 0;font-family:inherit;font-size:.9rem;color:var(--navy);outline:none;background:transparent;transition:border-color .2s;}
+.cf input:focus,.cf select:focus,.cf textarea:focus{border-color:var(--navy);}
+.cf input::placeholder,.cf textarea::placeholder{color:#aaa;}
+.cf .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.cf textarea{resize:vertical;min-height:120px;}
+.cf .send-btn{background:var(--navy);color:#fff;padding:14px 32px;border-radius:4px;border:none;font-family:inherit;font-weight:800;font-size:.92rem;cursor:pointer;transition:background .2s;width:100%;}
+.cf .send-btn:hover{background:var(--green);color:var(--navy);}
+
+/* ─── FOOTER ─── */
+.footer{background:var(--navy);padding:56px 48px 28px;position:relative;overflow:hidden;}
+.footer::before{content:'';position:absolute;right:-50px;bottom:-50px;width:0;height:0;border-left:220px solid transparent;border-bottom:220px solid var(--teal);opacity:.45;pointer-events:none;}
+.footer::after{content:'';position:absolute;right:80px;bottom:60px;width:0;height:0;border-left:110px solid transparent;border-bottom:110px solid var(--navy2);opacity:.55;pointer-events:none;}
+.footer-inner{max-width:1200px;margin:0 auto;position:relative;z-index:1;}
+.footer-top{display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:24px;padding-bottom:28px;}
+.footer-logo-pill{background:var(--navy2);border:3px solid var(--green);border-radius:60px;padding:10px 20px;display:inline-flex;align-items:center;gap:10px;margin-bottom:18px;}
+.footer-logo-pill svg{width:26px;height:26px;color:var(--green);}
+.footer-logo-pill .logo-name strong{font-size:.88rem;}
+.footer-tagline{font-size:1.6rem;font-weight:900;color:#fff;text-align:right;line-height:1.2;}
+.footer-cta{display:inline-block;background:var(--green);color:var(--navy);padding:13px 26px;border-radius:4px;text-decoration:none;font-weight:900;font-size:.88rem;margin-top:14px;display:block;width:fit-content;transition:background .2s;}
+.footer-cta:hover{background:#00ee00;}
+.footer-div{border:none;border-top:1px solid rgba(255,255,255,.1);margin:20px 0;}
+.footer-mid{display:grid;grid-template-columns:auto auto 1fr;gap:60px;align-items:start;}
+.footer-col h4{font-size:.72rem;font-weight:900;text-transform:uppercase;letter-spacing:1px;color:rgba(255,255,255,.35);margin-bottom:16px;}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:9px;}
+.footer-col ul li a{color:rgba(255,255,255,.72);text-decoration:none;font-size:.9rem;font-weight:600;display:flex;align-items:center;gap:6px;transition:color .2s;}
+.footer-col ul li a:hover{color:var(--green);}
+.footer-col ul li a svg{width:13px;height:13px;}
+.footer-contact-col{text-align:right;}
+.footer-contact-col .gt{font-size:1rem;font-weight:900;color:var(--green);margin-bottom:10px;}
+.footer-contact-col p{font-size:.9rem;color:rgba(255,255,255,.72);font-weight:600;margin-bottom:3px;}
+.footer-contact-col a{color:rgba(255,255,255,.72);text-decoration:none;font-size:.9rem;font-weight:600;transition:color .2s;}
+.footer-contact-col a:hover{color:var(--green);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.07);padding-top:20px;margin-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+.footer-bottom p{font-size:.76rem;color:rgba(255,255,255,.3);}
+.f-socials{display:flex;gap:8px;}
+.f-socials a{width:34px;height:34px;border:1px solid rgba(255,255,255,.12);border-radius:4px;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.5);font-size:.7rem;font-weight:700;text-decoration:none;transition:all .2s;}
+.f-socials a:hover{background:var(--green);color:var(--navy);border-color:var(--green);}
+
+/* ─── REVEAL ─── */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease;}
+.rv.on{opacity:1;transform:translateY(0);}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:960px){
+  .topbar,.tb-right{display:none;}
+  nav{padding:0 14px;height:60px;}
+  .nav-links{display:none;}
+  .ham{display:flex;}
+  .logo-pill{padding:3px 8px;gap:5px;border-width:1.5px;border-radius:30px;}
+  .logo-pill svg{width:13px;height:13px;}
+  .logo-name strong{font-size:.55rem;letter-spacing:.2px;}
+  .logo-name span{font-size:.38rem;letter-spacing:.5px;}
+  .btn-quote{display:none;}
+  .hero{padding:50px 20px 0;}
+  .hero-img-wrap{height:280px;}
+  .stats{justify-content:center;gap:28px;padding:32px 20px;}
+  .sec,.sec-sm{padding:50px 20px;}
+  .aws-cards,.sdg-inner,.offer-top,.offer-grid,.inv-inner,.split,.vals-inner,.vmc-grid,.hist-top,.faq-top,.faq-grid,.reviews-inner,.news-grid,.proj-grid,.contact-inner,.footer-mid{grid-template-columns:1fr;}
+  .rev-left{padding-right:0;border-right:none;padding-bottom:28px;border-bottom:1px solid var(--border);}
+  .rev-right{padding-left:0;}
+  .tl-item{grid-template-columns:1fr;}
+  .tl-right{grid-template-columns:1fr;}
+  .footer{padding:40px 20px 20px;}
+  .footer-top{flex-direction:column;}
+  .footer-tagline{text-align:left;}
+  .footer-bottom{flex-direction:column;align-items:flex-start;}
+  .footer-contact-col{text-align:left;}
+  .cta-band{grid-template-columns:1fr;padding:28px 24px;gap:16px;}
+  .contact-map{height:240px;}
+  .vals-right{height:260px;}
+  .orb-ring{width:220px;height:220px;}
+  .vals-circle{width:160px;height:160px;}
+  .vmc-card{border-right:none;border-bottom:1px solid rgba(255,255,255,.08);padding-bottom:24px;}
+  .sdg-feats{grid-template-columns:1fr;}
+  .sdg-feat{border-left:none!important;padding-left:0!important;}
+}
+@media(max-width:500px){
+  .hero h1{font-size:1.9rem;}
+  .stat-n{font-size:2.6rem;}
+  .cf .row2{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="tb-left">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.6 3.38 2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.8a16 16 0 0 0 6.29 6.29l.98-.98a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Have a Question? Call us : <strong>+263 77 350 6265</strong>
+  </div>
+  <div class="tb-right">
+    <a href="#why">Why Us</a>
+    <a href="#faq">FAQs</a>
+    <a href="#contact">Help &amp; Support</a>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="logo">
+    <a href="#home" style="text-decoration:none;">
+      <div class="logo-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        <div class="logo-name"><strong>Allan Andy Craig</strong><span>EST 2009 · Exploration &amp; Drilling</span></div>
+      </div>
+    </a>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#services">Solutions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></a></li>
+    <li><a href="#projects">Projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></a></li>
+    <li><a href="#contact">Contact Us</a></li>
+  </ul>
+  <div class="nav-r">
+    <a href="#contact" class="btn-quote">Free Quotation</a>
+    <button class="ham" id="ham"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- OVERLAY -->
+<div class="overlay" id="ov"></div>
+
+<!-- SLIDE PANEL -->
+<div class="panel" id="panel">
+  <button class="panel-x" id="px">✕</button>
+  <div class="panel-title">Site Navigation.</div>
+  <ul class="panel-nav">
+    <li><a href="#home" class="pl">Home Page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a></li>
+    <li><a href="#about" class="pl">About Us <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a></li>
+    <li><a href="#services" class="pl">Our Solutions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a></li>
+    <li><a href="#projects" class="pl">Projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a></li>
+    <li><a href="#contact" class="pl">Contact <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a></li>
+  </ul>
+  <div class="panel-promo-title">Invest In Clean &amp; Safe Water</div>
+  <img class="panel-img" src="thebg.jpg" alt="Drilling site">
+  <p class="panel-promo-text">Access to clean water is a fundamental right. We are dedicated to making it a reality for every community we serve across Zimbabwe. Visit us for expert advice on all your water needs.</p>
+  <a href="#contact" class="panel-promo-btn pl">Read More</a>
+  <div class="panel-socials">
+    <a href="#contact">FB</a><a href="#contact">TW</a><a href="#contact">IG</a><a href="#contact">IN</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <p class="hero-eyebrow">Have a Question? Call us : +263 77 350 6265</p>
+  <h1>Borehole Drilling In <span id="typed"></span><span class="hero-cursor"></span></h1>
+  <p class="hero-sub">Borehole Drilling Resources for Rural and Urban Water Supply</p>
+  <div class="hero-img-wrap">
+    <img src="thebg.jpg" alt="Allan Andy Craig drilling team at work">
+  </div>
+</section>
+
+<!-- STATS -->
+<div style="background:#fff;border-bottom:1px solid var(--border);">
+  <div class="stats rv">
+    <div class="stat"><div class="stat-n">500+</div><div class="stat-l">Boreholes Drilled</div></div>
+    <div class="stat"><div class="stat-n">90%</div><div class="stat-l">Customer Satisfaction</div></div>
+    <div class="stat"><div class="stat-n">200+</div><div class="stat-l">Solar Projects</div></div>
+  </div>
+</div>
+
+<!-- ALTERNATIVE WATER SYSTEMS -->
+<section class="sec rv" id="about" style="background:#fff;">
+  <div class="w">
+    <div class="aws-head">
+      <h2>Alternative Water Systems</h2>
+      <a href="#services" class="btn-quote">Find Out More</a>
+    </div>
+    <div class="aws-cards">
+      <div class="aws-card">
+        <div class="aws-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></div>
+        <h3>Vision</h3>
+        <p>Empowering communities through sustainable access to clean water, one borehole at a time — building a water-secure Zimbabwe for future generations.</p>
+      </div>
+      <div class="aws-card">
+        <div class="aws-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+        <h3>Mission</h3>
+        <p>To provide high-quality, sustainable borehole drilling solutions that meet the water needs of our clients while exceeding industry standards and regulatory requirements.</p>
+      </div>
+      <div class="aws-card">
+        <div class="aws-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3>Safety First</h3>
+        <p>Prioritizing the well-being and safety of employees, customers, and the environment in every single project we undertake across Zimbabwe.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SDG 6 DARK SECTION -->
+<section class="dark sec rv" id="why">
+  <div class="dark-tri tr1"></div>
+  <div class="dark-tri tr2"></div>
+  <div class="w">
+    <div class="sdg-inner">
+      <div class="sdg-left">
+        <h2>United Nations Sustainable Development Goal 6 (SDG 6)</h2>
+        <hr>
+        <p>At Allan Andy Craig Exploration &amp; Drilling we believe that access to clean water is a fundamental human right, and we are dedicated to making this a reality for communities worldwide, supporting SDG 6 and the UN's water-related initiatives across all of Zimbabwe.</p>
+        <div class="sdg-feats">
+          <div class="sdg-feat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+            <h4>Water Stewardship</h4>
+            <p>Promoting the wise use and conservation of water resources in all our operations.</p>
+          </div>
+          <div class="sdg-feat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            <h4>Quality Workmanship</h4>
+            <p>Delivering high-quality drilling services that meet and exceed customer expectations.</p>
+          </div>
+          <div class="sdg-feat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <h4>Community Focus</h4>
+            <p>Ensuring every community has reliable access to safe, clean water year-round.</p>
+          </div>
+          <div class="sdg-feat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <h4>Environmental Care</h4>
+            <p>Minimizing ecological footprint and promoting responsible resource management.</p>
+          </div>
+        </div>
+        <a href="#services" class="sdg-btn">Drilling Solutions</a>
+      </div>
+      <div class="sdg-right">
+        <div class="sdg-photo">
+          <img src="" alt="Allan Andy Craig engineer on site">
+        </div>
+        <div class="sdg-why">
+          <h3>Why Choose Allan Andy Craig Drilling</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Get top results guaranteed</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Get expert's advice from qualified engineers</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Get quality workmanship at competitive prices</li>
+          </ul>
+        </div>
+        <div class="sdg-call">
+          <div class="call-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.6 3.38 2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.8a16 16 0 0 0 6.29 6.29l.98-.98a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <div><div class="call-label">Call For Expert's Advice</div><div class="call-num">+263 77 350 6265</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE OFFER -->
+<section class="sec rv" id="services" style="background:#fff;">
+  <div class="w">
+    <div class="offer-top">
+      <div>
+        <h2>What We Offer.</h2>
+        <p class="lead" style="margin-top:12px;">Allan Andy Craig Exploration &amp; Drilling provides expert water solutions, delivering safe and clean water to local properties with professionalism and excellence.</p>
+      </div>
+      <p class="body">Our mission is to provide reliable access to clean water for local properties, delivering top-notch services for projects of all sizes. Our expert team is committed to excellence, ensuring the safe and efficient delivery of water solutions that meet your needs.</p>
+    </div>
+    <hr class="offer-hr">
+    <div class="offer-grid">
+      <div class="o-card">
+        <div class="o-img"><img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=600&q=80" alt="Borehole Survey"></div>
+        <div class="o-body"><span class="o-cat">Borehole Siting</span><h3>PQWT Hydro-Geological Site Survey</h3></div>
+      </div>
+      <div class="o-card">
+        <div class="o-img"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80" alt="Drilling"></div>
+        <div class="o-body"><span class="o-cat">Drilling</span><h3>Borehole Drilling &amp; Casing</h3></div>
+      </div>
+      <div class="o-card">
+        <div class="o-img"><img src="https://images.unsplash.com/photo-1590496793929-36417d3117de?w=600&q=80" alt="Pump Installation"></div>
+        <div class="o-body"><span class="o-cat">Equipping</span><h3>Pump Installation &amp; Water Reticulation</h3></div>
+      </div>
+      <div class="o-card">
+        <div class="o-img"><img src="https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=600&q=80" alt="ZINWA Permits"></div>
+        <div class="o-body"><span class="o-cat">Permits</span><h3>ZINWA Authority To Drill</h3></div>
+      </div>
+      <div class="o-card">
+        <div class="o-img"><img src="drills.jpg" alt="Water Tanks"></div>
+        <div class="o-body"><span class="o-cat">Water Storage Tanks</span><h3>Elevated &amp; Ground Mounted Water Storage Tanks</h3></div>
+      </div>
+      <div class="o-card">
+        <div class="o-img"><img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80" alt="Borehole Repairs"></div>
+        <div class="o-body"><span class="o-cat">Borehole Repairs</span><h3>Borehole System Repairs &amp; Maintenance</h3></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="mq">
+  <div class="mq-track">
+    <span class="mq-item">Wherever You Need A Drilling Partner —</span>
+    <span class="mq-item">Allan Andy Craig Is There —</span>
+    <span class="mq-item">Clean Water For All Zimbabwe —</span>
+    <span class="mq-item">Wherever You Need A Drilling Partner —</span>
+    <span class="mq-item">Allan Andy Craig Is There —</span>
+    <span class="mq-item">Clean Water For All Zimbabwe —</span>
+  </div>
+</div>
+
+<!-- INVEST CTA DARK -->
+<section class="dark sec rv">
+  <div class="dark-tri tr1"></div>
+  <div class="dark-tri tr2"></div>
+  <div class="w">
+    <div class="inv-inner">
+      <div>
+        <p class="inv-eyebrow">Your Journey to Sustainable Water Access</p>
+        <h2 class="inv-h2">Drill Into Sustainable Future – Invest In Clean Water Solutions</h2>
+        <p class="inv-p">Embark on a journey to secure a sustainable future and take control of your water security. By choosing to invest in clean water solutions, you're contributing to a healthier community and a prosperous future for Zimbabwe's generations to come. Make a positive impact on the environment and your bottom line by investing responsibly.</p>
+        <a href="#about" class="inv-link">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px;"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
+      </div>
+      <div>
+        <h3 class="inv-h3">Secure a brighter future with personalized borehole drilling solutions expertly designed to meet your unique water needs and drive long-term growth.</h3>
+        <ul class="inv-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Water security insights and trends</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Investing in sustainable water solutions</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Innovative borehole drilling approaches</li>
+        </ul>
+        <hr class="inv-hr">
+        <div class="sdg-call">
+          <div class="call-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.6 3.38 2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.8a16 16 0 0 0 6.29 6.29l.98-.98a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <div><div class="call-label">Call For Expert's Advice</div><div class="call-num">+263 77 350 6265</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ADVISOR SPLIT -->
+<section class="sec rv" style="background:#fff;">
+  <div class="w">
+    <div class="split">
+      <div class="split-photo" style="aspect-ratio:4/5;"><img src="https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=700&q=80" alt="Borehole advisors" style="height:100%;"></div>
+      <div>
+        <div class="eyebrow-bar"><div class="bar"></div><p>Stay ahead of the curve in water security – latest trends in borehole drilling and sustainable water solutions.</p></div>
+        <hr class="split-hr">
+        <h2 class="split-h2">Expert Borehole Drilling Advisors For Smarter Water Management Decisions.</h2>
+        <p class="split-p">Your Partner in Achieving Sustainable Water Solutions, Efficient Drilling Operations, and Informed Water Management Strategies across Zimbabwe and beyond. We provide tailored guidance for every client.</p>
+        <a href="#contact" class="outline-btn">Get In Touch</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MISSION DARK SPLIT -->
+<section class="dark sec rv">
+  <div class="dark-tri tr1"></div>
+  <div class="dark-tri tr2"></div>
+  <div class="w">
+    <div class="split dark-split">
+      <div>
+        <div class="eyebrow-bar"><div class="bar"></div><p style="color:rgba(255,255,255,.4);">Company Mission, Values &amp; Approach</p></div>
+        <hr class="split-hr">
+        <h2 class="split-h2">Drilling With Full Clarity, Navigating Complex Water Challenges With Confidence And Expertise.</h2>
+        <p class="split-p">Providing Innovative, Tailored, and Sustainable Water Solutions That Empower Communities, Drive Economic Growth, and Foster a Brighter Future. Drilling With Full Clarity, Navigating Complex Water Challenges With Confidence, Expertise, and Precision.</p>
+        <a href="#services" class="sdg-btn">View Solutions</a>
+      </div>
+      <div class="split-photo" style="aspect-ratio:4/3;"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=700&q=80" alt="Drilling with clarity" style="height:100%;"></div>
+    </div>
+  </div>
+</section>
+
+<!-- POWER OF WATER SPLIT -->
+<section class="sec rv" style="background:#fff;">
+  <div class="w">
+    <div class="split">
+      <div class="split-photo" style="aspect-ratio:4/3;"><img src="https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=700&q=80" alt="Water security" style="height:100%;"></div>
+      <div>
+        <div class="eyebrow-bar"><div class="bar"></div><p>Unlocking Prosperity Through Water: Journey to Sustainable Hydration and Community Growth</p></div>
+        <hr class="split-hr">
+        <h2 class="split-h2">Tap Into The Power Of Water Security And Stability</h2>
+        <p class="split-p">Unlocking Prosperity Through Water: Navigating the Path to Reliable, Sustainable, and Equitable Access to Clean Water, Empowering Communities to Thrive and Reach Their Full Potential. Water security is the foundation of every thriving community.</p>
+        <a href="#contact" class="outline-btn">Learn More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OUR VALUES DARK -->
+<section class="dark sec rv" id="values">
+  <div class="dark-tri tr1"></div>
+  <div class="dark-tri tr2"></div>
+  <div class="w">
+    <div class="vals-inner">
+      <div class="vals-left">
+        <p style="font-size:.78rem;font-weight:700;color:var(--green);letter-spacing:.5px;margin-bottom:10px;">Invest in Safe &amp; Sustainable Water with Allan Andy Craig</p>
+        <h2>Our Values</h2>
+        <p class="sub">This is what we believe in</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Teamwork:</strong> Fostering a culture of collaboration, respect, and open communication among employees.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Customer Focus:</strong> Understanding and meeting the unique needs and expectations of each customer.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Accountability:</strong> Taking ownership of actions, decisions, and outcomes, and being responsible for mistakes.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Continuous Improvement:</strong> Encouraging learning, growth, and progress in all aspects of the business.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Community Engagement:</strong> Contributing to the well-being and development of the local communities where the company operates.</span></li>
+        </ul>
+      </div>
+      <div class="vals-right">
+        <div class="orb-ring"></div>
+        <div class="orb orb1" onmouseover="setVal('Integrity','Conducting business with transparency, honesty, and ethics.')" ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <div class="orb orb2" onmouseover="setVal('Innovation','Embracing new technologies, techniques, and ideas to improve efficiency and sustainability.')" ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a7 7 0 0 1 7 7c0 3.87-3.13 7-7 7S5 12.87 5 9a7 7 0 0 1 7-7z"/><path d="M12 16v6"/></svg></div>
+        <div class="orb orb3" onmouseover="setVal('Growth','Encouraging learning, progress, and development in all aspects of our business and communities.')" ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/></svg></div>
+        <div class="orb orb4" onmouseover="setVal('Environment','Minimizing the company\'s ecological footprint and promoting responsible resource management.')" ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3l18 18M10.5 6a7 7 0 0 1 7 7"/></svg></div>
+        <div class="vals-circle"><div class="vals-circle-title" id="vt">Integrity</div><div class="vals-circle-text" id="vs">Conducting business with transparency, honesty, and ethics.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISION MISSION CULTURE (dark) -->
+<section class="dark sec rv" style="padding-top:0!important;">
+  <div class="w">
+    <div class="vmc-grid">
+      <div class="vmc-card">
+        <h3>Our Vision</h3>
+        <div class="vmc-img"><img src="https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=500&q=80" alt="Vision"></div>
+        <p>Empowered communities through sustainable access to clean water, one borehole at a time — leading Zimbabwe's water access revolution.</p>
+      </div>
+      <div class="vmc-card">
+        <h3>Our Mission</h3>
+        <div class="vmc-img"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=500&q=80" alt="Mission"></div>
+        <p>To provide high-quality, sustainable borehole drilling solutions that meet the water needs of our clients while exceeding industry standards.</p>
+      </div>
+      <div class="vmc-card">
+        <h3>Our Culture</h3>
+        <div class="vmc-img"><img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=500&q=80" alt="Culture"></div>
+        <p>We are dedicated to fostering a culture of excellence, safety, and environmental responsibility across every team member and every project.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPANY HISTORY TIMELINE -->
+<section class="sec rv" style="background:#fff;">
+  <div class="w">
+    <div class="hist-top">
+      <div>
+        <h2>Company History.</h2>
+        <p style="color:var(--gray);font-size:.88rem;margin-top:6px;">Ensuring clean and safe water for our clients</p>
+      </div>
+      <p style="font-size:.9rem;color:var(--gray);line-height:1.7;">Promoting the wise use and conservation of water resources in all our operations across Zimbabwe since 2009.</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-left"><div class="tl-year">2009</div><div class="tl-label">The Founding Vision</div></div>
+        <div class="tl-right">
+          <div class="tl-photo"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=500&q=80" alt="Founding"></div>
+          <p class="tl-text">Allan Andy Craig Exploration &amp; Drilling was founded in Harare, Zimbabwe, with a vision to become the leading borehole drilling company in Zimbabwe, renowned for delivering exceptional quality and services that exceed our clients' expectations. We began with a single rig and a team of dedicated engineers committed to bringing clean water to communities.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-left"><div class="tl-year">2013</div><div class="tl-label">Fleet Expansion</div></div>
+        <div class="tl-right">
+          <div class="tl-photo"><img src="https://images.unsplash.com/photo-1590496793929-36417d3117de?w=500&q=80" alt="Solar"></div>
+          <p class="tl-text">We expanded our fleet to include hydraulic and table-drive multipurpose drilling rigs and cutting-edge support equipment. We also launched our solar-powered borehole division, bringing off-grid water solutions to rural communities across Zimbabwe for the first time.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-left"><div class="tl-year">2019</div><div class="tl-label">National Expansion</div></div>
+        <div class="tl-right">
+          <div class="tl-photo"><img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=500&q=80" alt="Expansion"></div>
+          <p class="tl-text">Allan Andy Craig expanded operations to cover all 10 provinces of Zimbabwe, completing over 500 boreholes. We achieved full ZINWA and EIZ certification and launched our irrigation division, offering drip and sprinkler systems for commercial farms and homesteads.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec rv" id="faq" style="background:#fff;">
+  <div class="w">
+    <div class="faq-top">
+      <div>
+        <h2>Borehole FAQ's.</h2>
+        <p class="faq-sub" style="margin-top:12px;">If you have burning questions, we may have already answered them below, however if not <a href="#contact">please get in touch</a></p>
+      </div>
+      <p class="faq-sub">Below are the most Frequently Asked Questions (FAQs) and we have tried to answer them. Please click on a question to reveal the answer.</p>
+    </div>
+    <div class="faq-grid" id="faqGrid">
+      <div class="faq-item" onclick="toggleFaq(0)"><div class="faq-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></div><p>Do you offer services for residential or commercial properties?</p></div>
+      <div class="faq-item" onclick="toggleFaq(1)"><div class="faq-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></div><p>What is a borehole geo survey?</p></div>
+      <div class="faq-item" onclick="toggleFaq(2)"><div class="faq-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></div><p>What is the maximum depth you can drill?</p></div>
+      <div class="faq-item" onclick="toggleFaq(3)"><div class="faq-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></div><p>What types of pumps do you install?</p></div>
+      <div class="faq-item" onclick="toggleFaq(4)"><div class="faq-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></div><p>How long does borehole drilling take?</p></div>
+      <div class="faq-item" onclick="toggleFaq(5)"><div class="faq-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></div><p>Do you offer maintenance services?</p></div>
+      <div class="faq-item" onclick="toggleFaq(6)"><div class="faq-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></div><p>What type of experience do you have?</p></div>
+      <div class="faq-item" onclick="toggleFaq(7)"><div class="faq-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></div><p>What are the benefits of solar-powered borehole equipping?</p></div>
+    </div>
+    <div id="faqAnswers"></div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec rv" style="background:var(--light);">
+  <div class="w">
+    <div class="reviews-inner">
+      <div class="rev-left">
+        <h2>Reviews From Our Clients.</h2>
+        <p class="sub">What our clients say about our services</p>
+        <div class="stars-big">★★★★★</div>
+        <div class="rating-text">Rating 4.8 / 5.0 (200+ total reviews)</div>
+      </div>
+      <div class="rev-right">
+        <div class="rev-slides">
+          <div class="rev-track" id="rt">
+            <div class="rev-slide">
+              <p class="rev-quote">"I recently had my borehole done by Allan Andy Craig Exploration &amp; Drilling and was thoroughly impressed by both the exquisite experience and the impeccable service. The attentive and knowledgeable staff ensured that their service was a memorable one, providing excellent recommendations and ensuring our satisfaction. I can't recommend them enough for a fantastic experience."</p>
+              <div class="reviewer"><div class="rev-av">TM</div><div><div class="rev-name">Tatenda Moyo</div><div class="rev-loc">Harare, Zimbabwe</div><div class="rev-rating">★★★★★ 5/5</div></div></div>
+            </div>
+            <div class="rev-slide">
+              <p class="rev-quote">"I recently had the pleasure of utilising the services of Allan Andy Craig, and I must say, the experience exceeded my expectations on every level. From start to finish, their professionalism, expertise, and commitment to customer satisfaction were truly exceptional. Overall an outstanding company to work with."</p>
+              <div class="reviewer"><div class="rev-av">SC</div><div><div class="rev-name">Sandra Chikwanda</div><div class="rev-loc">Mt Pleasant, Harare</div><div class="rev-rating">★★★★★ 5/5</div></div></div>
+            </div>
+            <div class="rev-slide">
+              <p class="rev-quote">"I recently had the pleasure of working with Allan Andy Craig and I must say it was an outstanding experience from start to finish. They demonstrated the utmost professionalism and expertise. I highly recommend their services for anyone in need of borehole drilling or solar water systems in Zimbabwe."</p>
+              <div class="reviewer"><div class="rev-av">RM</div><div><div class="rev-name">Rossaine Mahere</div><div class="rev-loc">Mutare</div><div class="rev-rating">★★★★☆ 4.5/5</div></div></div>
+            </div>
+          </div>
+          <div class="rev-dots">
+            <div class="dot on" onclick="goRev(0)"></div>
+            <div class="dot" onclick="goRev(1)"></div>
+            <div class="dot" onclick="goRev(2)"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="sec rv" id="projects" style="background:#fff;">
+  <div class="w">
+    <h2 style="font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:900;color:var(--navy);margin-bottom:36px;">Projects.</h2>
+    <div class="proj-grid">
+      <div class="proj-card">
+        <div class="proj-img"><img src="https://images.unsplash.com/photo-1590496793929-36417d3117de?w=700&q=80" alt="Solar Borehole"></div>
+        <div class="proj-body"><div class="proj-cat">Borehole Installation</div><h3>Solar-Powered Borehole</h3></div>
+      </div>
+      <div class="proj-card">
+        <div class="proj-img"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=700&q=80" alt="Borehole Drilling"></div>
+        <div class="proj-body"><div class="proj-cat">Borehole Drilling</div><h3>Borehole Drilling &amp; Installation</h3></div>
+      </div>
+      <div class="proj-card">
+        <div class="proj-img"><img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=700&q=80" alt="Solar Pump"></div>
+        <div class="proj-body"><div class="proj-cat">Borehole Installation</div><h3>Solar Pump And Water Tank Installation</h3></div>
+      </div>
+      <div class="proj-card">
+        <div class="proj-img"><img src="https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=700&q=80" alt="Bush Pump"></div>
+        <div class="proj-body"><div class="proj-cat">Borehole Installation</div><h3>Borehole Drilling And Bush Pump Installation</h3></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<div class="cta-band rv">
+  <h3>Discuss Your Borehole Drilling Projects &amp; Objectives With Us</h3>
+  <a href="#contact" class="cta-band-btn">Get In Touch With Us</a>
+</div>
+
+<!-- NEWS -->
+<section class="sec rv" style="background:#fff;">
+  <div class="w">
+    <div class="news-head">
+      <h2>Borehole News</h2>
+      <a href="#contact" class="btn-quote" style="background:var(--green);color:var(--navy);">More News &amp; Insights</a>
+    </div>
+    <div class="news-grid">
+      <div class="news-item">
+        <div class="news-meta"><span>April 2026</span><span>||</span><span>Borehole</span><span>||</span><span>3 min</span></div>
+        <h3>A Sustainable Way To Get Clean Water — The Allan Andy Craig Way</h3>
+        <a href="#contact" class="read-more">Read More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
+      </div>
+      <div class="news-item">
+        <img src="https://images.unsplash.com/photo-1590496793929-36417d3117de?w=600&q=80" alt="Solar">
+        <div class="news-meta"><span>March 2026</span><span>||</span><span>Solar</span><span>||</span><span>3.5 min</span></div>
+        <h3>Benefits Of Variable Frequency Drive In Agricultural Irrigation &amp; Solar Borehole Systems</h3>
+        <a href="#contact" class="read-more">Read More <svg viewBox="0 0 24 24" class="read-more" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="background:#fff;">
+  <div class="contact-map">
+    <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=30.95,-18.0,31.15,-17.7&layer=mapnik&marker=-17.8289,31.0534" allowfullscreen loading="lazy" title="Harare Zimbabwe"></iframe>
+  </div>
+  <div class="sec rv">
+    <div class="w">
+      <div style="text-align:center;margin-bottom:40px;">
+        <h2 style="font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:900;color:var(--navy);">Contact Us.</h2>
+      </div>
+      <div class="contact-inner">
+        <div class="contact-info">
+          <h2>Contact Information.</h2>
+          <div class="contact-block">
+            <div class="contact-block-title">Office Address</div>
+            <p>Allan Andy Craig Exploration &amp; Drilling</p>
+            <p>Harare, Zimbabwe</p>
+          </div>
+          <div class="contact-block">
+            <div class="contact-block-title">Phone</div>
+            <a href="tel:+263773506265">+263 77 350 6265</a>
+          </div>
+          <div class="contact-block">
+            <div class="contact-block-title">Email Address</div>
+            <a href="mailto:sales@allandexploration.com">sales@allandexploration.com</a>
+            <p>allandexploration.com</p>
+          </div>
+          <div class="contact-block">
+            <div class="contact-block-title">Business Hours</div>
+            <p>Monday – Friday: 07:30 – 18:00</p>
+            <p>Saturday: 08:00 – 13:00</p>
+          </div>
+          <div class="contact-block">
+            <div class="contact-block-title">Connect Socially</div>
+            <div class="contact-socials">
+              <a href="#contact">FB</a><a href="#contact">TW</a><a href="#contact">IG</a><a href="#contact">IN</a>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="contact-form-title">Lets Discuss Your Next Project.</div>
+          <div class="cf">
+            <input type="text" placeholder="Name">
+            <div class="row2">
+              <input type="email" placeholder="Email">
+              <input type="tel" placeholder="Phone">
+            </div>
+            <input type="text" placeholder="Subject">
+            <textarea placeholder="Tell us about your project…"></textarea>
+            <button class="send-btn" onclick="handleSend(event)">Send Message</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo-pill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:26px;height:26px;color:var(--green);"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          <div class="logo-name"><strong>Allan Andy Craig</strong><span>EST 2009 · Exploration &amp; Drilling</span></div>
+        </div>
+        <a href="#contact" class="footer-cta">Get In Touch With Us</a>
+      </div>
+      <div class="footer-tagline">Alternative Water Systems</div>
+    </div>
+    <div class="footer-div"></div>
+    <div class="footer-mid">
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Borehole Siting <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a></li>
+          <li><a href="#services">Drilling &amp; Casing <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a></li>
+          <li><a href="#services">Water Storage Tanks <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a></li>
+          <li><a href="#services">Drilling Permits <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a></li>
+          <li><a href="#services">Borehole Repairs <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a></li>
+          <li><a href="#services">Pump Installations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Our Solutions</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#faq">FAQs</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact-col">
+        <div class="gt">Get In Touch.</div>
+        <p style="font-size:1.25rem;font-weight:900;color:#fff;margin-bottom:6px;">+263 77 350 6265</p>
+        <p>Allan Andy Craig Exploration &amp; Drilling</p>
+        <a href="mailto:sales@allandexploration.com">sales@allandexploration.com</a>
+        <p style="margin-top:4px;">Harare, Zimbabwe</p>
+        <p style="margin-top:2px;">Mon–Fri: 07:30–18:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2009 – 2026 • Allan Andy Craig Exploration &amp; Drilling • All Rights Reserved • Harare, Zimbabwe</p>
+      <div class="f-socials"><a href="#contact">FB</a><a href="#contact">TW</a><a href="#contact">IG</a><a href="#contact">IN</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ─── PANEL ───
+const ham=document.getElementById('ham'),panel=document.getElementById('panel'),ov=document.getElementById('ov'),px=document.getElementById('px');
+function openPanel(){panel.classList.add('open');ov.classList.add('on');ham.classList.add('open');}
+function closePanel(){panel.classList.remove('open');ov.classList.remove('on');ham.classList.remove('open');}
+ham.addEventListener('click',()=>panel.classList.contains('open')?closePanel():openPanel());
+px.addEventListener('click',closePanel);ov.addEventListener('click',closePanel);
+document.querySelectorAll('.pl').forEach(l=>l.addEventListener('click',closePanel));
+
+// ─── TYPED ───
+const words=['Zimbabwe','Harare','Bulawayo','Mutare','Gweru','Masvingo','Chinhoyi'];
+let wi=0,ci=0,del=false,el=document.getElementById('typed');
+function type(){const w=words[wi];if(!del){el.textContent=w.slice(0,ci+1);ci++;if(ci===w.length){del=true;setTimeout(type,1900);return;}}else{el.textContent=w.slice(0,ci-1);ci--;if(ci===0){del=false;wi=(wi+1)%words.length;}}setTimeout(type,del?55:105);}
+type();
+
+// ─── VALUES CIRCLE ───
+function setVal(t,s){document.getElementById('vt').textContent=t;document.getElementById('vs').textContent=s;}
+
+// ─── REVIEWS ───
+let rc=0;const rt=document.getElementById('rt'),rdots=document.querySelectorAll('.dot');
+function goRev(n){rc=n;rt.style.transform=`translateX(-${rc*100}%)`;rdots.forEach((d,i)=>d.classList.toggle('on',i===rc));}
+setInterval(()=>goRev((rc+1)%3),5500);
+
+// ─── FAQ ───
+const faqData=[
+  'Yes, we offer services for both residential and commercial properties across all of Zimbabwe.',
+  'A borehole geo survey uses geophysical equipment (electrical resistivity) to identify the best drilling location and expected water depth before any drilling begins — saving money and increasing success rates.',
+  'We can drill to depths of 120m or more depending on geological conditions. Our team assesses each site individually to determine the optimal depth.',
+  'We install submersible pumps, solar pumps, bush pumps, and surface pumps — matched to your specific borehole yield and site requirements.',
+  'A standard borehole project typically takes 3–7 working days from survey to full completion, depending on depth and geological conditions at your site.',
+  'Yes, we offer comprehensive borehole maintenance, rehabilitation, cleaning, and repair services for existing boreholes across Zimbabwe.',
+  'With 15+ years of experience, our qualified engineering team has successfully drilled 500+ boreholes across Zimbabwe in a wide range of geological conditions.',
+  'Solar-powered systems eliminate electricity costs, work perfectly in off-grid locations, require minimal maintenance, have zero running costs, and provide long-term reliable water supply.'
+];
+function toggleFaq(i){const existing=document.querySelector('.faq-answer.show');if(existing){existing.classList.remove('show');existing.remove();}const items=document.querySelectorAll('.faq-item');const ans=document.createElement('div');ans.className='faq-answer show';ans.textContent=faqData[i];items[i].insertAdjacentElement('afterend',ans);}
+
+// ─── CONTACT FORM ───
+function handleSend(e){e.preventDefault();const b=e.target;b.textContent='Message Sent ✓';b.style.background='#00aa00';setTimeout(()=>{b.textContent='Send Message';b.style.background='';},3500);}
+
+// ─── SCROLL REVEAL ───
+const rvEls=document.querySelectorAll('.rv');
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');obs.unobserve(e.target);}});},{threshold:.07});
+rvEls.forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
